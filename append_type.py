@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 with open('frontend/utils/types.ts', 'a') as f:
     f.write('
 export interface BulkActionResponse {
